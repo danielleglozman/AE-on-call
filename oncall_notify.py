@@ -5,6 +5,8 @@ ROTATION = [
     ("Danielle", "U0AA92U6746"),
     ("Omer",     "U0AA6FVB3T7"),
     ("Or",       "U0A2L1S6RS5"),
+    ("Savyon",   "U05BK7ENV7S"),
+    ("Tali",     "U087BCY2W4F"),
     ("Yuval",    "U0AD9805RJT"),
 ]
 ROTATION_START = date(2026, 5, 3)
