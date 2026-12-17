@@ -10,7 +10,7 @@ ROTATION = [
     ("Yuval",    "U0AD9805RJT"),
 ]
 ROTATION_START = date(2026, 5, 3)
-ROTATION_OFFSET = 0
+ROTATION_OFFSET = 4
 
 def get_oncall(week_offset=0):
     weeks_elapsed = (date.today() - ROTATION_START).days // 7 + week_offset
